@@ -4,12 +4,12 @@
 ### Abeerah Ateeq
 
 #### About Me
-I am a dedicated and enthusiastic college I.C.S student with a passion for freelancing, digital marketing, and video editing. I am committed to expanding my skill set and knowledge in various domains to build a successful career in the tech industry.
+I am a BS software engineering student.I am currently enrolled in an Ai engineering courses at PIAIC.I have completed my certification in freelancing and digital marketing recently to have a good start.
 
 #### Education & Learning
-- **College I.C.S Student**
-- **Freelancing, Digital Marketing, and Video Editing** - Learning from Digiskills.com
-- **Website Development** - Proficient in building websites using Wix.com
+- **VU Student**
+- **Freelancing, Digital Marketing, and Ai engineering** -
+- **Website Development** - Proficient in building websites using Wix.com and HTML
 
 #### Current Courses
 - **Certified Cloud Applied Generative AI Engineer** - PIAIC (One-Year Course)
@@ -19,23 +19,19 @@ I am a dedicated and enthusiastic college I.C.S student with a passion for freel
   - Python Development
   - Prompt Engineering
   - Custom GPT
-  - Langchain Tool Expertise
-  - FastAPI and Databases
-  - Microservices using Kafka
-  - TensorFlow and PyTorch Model Development
-  - Cloud Development using Kubernetes
-  - TypeScript and Next.js
+    Langchain Tool Expertise
+ 
+  
 
 #### Skills
 - **Freelancing**
 - **Digital Marketing**
-- **Video Editing**
-- **Website Development** using Wix.com
+- **Website Development** using Wix.com and HTML
 - **AI & Machine Learning** (ongoing)
 - **Cloud Technologies** (ongoing)
-- **Programming Languages**: Python (ongoing), TypeScript (ongoing)
-- **Development Tools**: Docker, Kubernetes (ongoing)
-- **Frameworks & Libraries**: FastAPI, TensorFlow, PyTorch (ongoing)
+- **Programming Languages**: Python  (ongoing)
+- **Development Tools**: Docker (ongoing)
+- **Frameworks & Libraries**: FastAPI, PyTorch (ongoing)
 
 #### Goals
 My goal is to leverage my diverse skill set to create innovative solutions and contribute effectively to the tech community. I am particularly interested in the fields of AI and cloud computing, and I aspire to become an expert in these areas.
