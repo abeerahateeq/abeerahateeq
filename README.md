@@ -1,23 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE1F0,35:DCCBFF,70:BDEBFF,100:C7F5E8&height=210&section=header&text=Hey,%20I'm%20Abeerah&fontSize=43&fontColor=51466D&animation=twinkling&fontAlignY=36&desc=AI%2FML%20Engineer%20%20%7C%20%20Software%20Engineering%20Student&descAlignY=58&descSize=16&descColor=655B7D" width="100%" alt="Pastel animated profile header"/>
-
-<img src="https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyeXQ1NnBxZnJlNzlkM29lczdqOTV5bDNwZzNxbnI0bTA0MjVnaGZzbSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/Hb1m3Eo7Brsdk2ywQF/giphy.gif" width="112" alt="Chibi Gojo"/>
+<img src="./assets/developer-header.svg" width="100%" alt="Abeerah Ateeq — AI/ML Engineer and Software Engineering Student"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=18&pause=1200&color=9B7AD6&center=true&vCenter=true&width=700&lines=Building+thoughtful+AI+and+software;Agentic+systems+%7C+LLM+pipelines+%7C+AI+evaluation;Curious+by+nature.+Builder+by+choice." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1300&color=8C7BC8&center=true&vCenter=true&width=720&lines=AI%2FML+%26+Agentic+Systems;Software+Engineering+Student;Building+useful+things%2C+one+commit+at+a+time" alt="Animated developer tagline"/>
 
-<br>
-
-<a href="https://linkedin.com/in/abeerah-ateeq-141750318"><img src="https://img.shields.io/badge/LinkedIn-B9A4E8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/abeerahateeq"><img src="https://img.shields.io/badge/GitHub-9C91B8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://portfolio-mauve-ten-dovyjyasgp.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-A8CDEB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:abeerahateeq7017@gmail.com"><img src="https://img.shields.io/badge/Email-F2A9C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=abeerahateeq&label=profile%20visitors&color=C6A9E8&style=flat" alt="Profile visitors"/>
+<a href="https://linkedin.com/in/abeerah-ateeq-141750318"><img src="https://img.shields.io/badge/LinkedIn-8B78B8?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/abeerahateeq"><img src="https://img.shields.io/badge/GitHub-30364F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://portfolio-mauve-ten-dovyjyasgp.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7D9CCB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:abeerahateeq7017@gmail.com"><img src="https://img.shields.io/badge/Email-C58FAE?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -90,26 +82,30 @@ I enjoy taking ideas from problem analysis to working products, with a particula
 
 ## Selected work
 
-<sub>Each project is expandable. Select a title to see what it does and open its repository or demo.</sub>
+A selection of projects I've designed, built, tested, and shipped. Each illustrated preview links to the project; expand its details for the overview and demos.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/abeerahateeq/Scientific-Discovery-Operating-System-SDOS-"><img src="./assets/project-sdos.svg" width="100%" alt="SDOS — Scientific Discovery Operating System"/></a>
 
 <details>
-<summary><b>SDOS</b> · Scientific Discovery</summary>
+<summary><b>SDOS</b> · Scientific Discovery Operating System</summary>
 <br>
-An AI research platform connecting scattered papers into a structured knowledge space.
+An AI research platform that turns scattered papers into connected knowledge.
 
 - Paper ingestion and semantic search
 - Knowledge graphs and hypothesis generation
-- Focus on traceable, useful research workflows
+- Traceable research workflows
 
-<a href="https://github.com/abeerahateeq/Scientific-Discovery-Operating-System-SDOS-">Repository</a>
+<a href="https://github.com/abeerahateeq/Scientific-Discovery-Operating-System-SDOS-">View repository →</a>
 </details>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/abeerahateeq/MINTI"><img src="./assets/project-minti.svg" width="100%" alt="MINTI — AI Thinking Companion"/></a>
 
 <details>
 <summary><b>MINTI</b> · AI Thinking Companion</summary>
@@ -120,13 +116,15 @@ A tool that helps people reflect, think through ideas, and clarify their own ans
 - Gemini with Groq/Qwen fallback
 - Launched publicly
 
-<strong>DoraHacks 2.0 — Top 30, $800 prize</strong>
+**DoraHacks 2.0 — Top 30, $800 prize**
 </details>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/abeerahateeq/immigration-website-quality-auditor"><img src="./assets/project-auditor.svg" width="100%" alt="Immigration Website Quality Auditor"/></a>
 
 <details>
 <summary><b>Immigration Website Quality Auditor</b></summary>
@@ -140,7 +138,9 @@ An AI-assisted audit tool for authorized immigration consultancy websites.
 </details>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/abeerahateeq/transcript-to-action-pipeline"><img src="./assets/project-transcript.svg" width="100%" alt="Transcript-to-Action Pipeline"/></a>
 
 <details>
 <summary><b>Transcript-to-Action Pipeline</b></summary>
@@ -156,7 +156,9 @@ Turns meeting transcripts into concise summaries and structured action items.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/abeerahateeq/Lead-Scoring-Model"><img src="./assets/project-lead-scoring.svg" width="100%" alt="Lead Scoring Model"/></a>
 
 <details>
 <summary><b>Lead Scoring Model</b></summary>
@@ -166,11 +168,13 @@ A reproducible lead-scoring pipeline built with synthetic data.
 - Notebook and Python implementation
 - Scored dataset and qualified lead list
 
-<a href="https://github.com/abeerahateeq/Lead-Scoring-Model">Repository</a>
+<a href="https://github.com/abeerahateeq/Lead-Scoring-Model">View repository →</a>
 </details>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
+
+<a href="https://saharapath.base44.app"><img src="./assets/project-sahara.svg" width="100%" alt="Sahara Path — AI Eligibility Guide"/></a>
 
 <details>
 <summary><b>Sahara Path</b> · AI Eligibility Guide</summary>
@@ -180,9 +184,9 @@ A conversational guide to Pakistan's social safety-net programs.
 - Deterministic rules engine gives the eligibility verdict
 - AI generates plain-language explanations in English and Urdu
 
-<strong>USAII Global AI Hackathon 2026 — #84 of 424, Final Judging</strong>
+**USAII Global AI Hackathon 2026 — #84 of 424, Final Judging**
 
-<a href="https://saharapath.base44.app">Live app</a>
+<a href="https://saharapath.base44.app">Open live app →</a>
 </details>
 
 </td>
@@ -200,10 +204,6 @@ A conversational guide to Pakistan's social safety-net programs.
 - In-Browser ML Classifier — Decision Tree and KNN implemented from scratch in JavaScript
 
 </details>
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/216649436-05c6a71a-0566-45aa-bc3f-f258ab12e491.gif" width="78" alt="Small animated coding sticker"/>
-</div>
 
 ---
 
