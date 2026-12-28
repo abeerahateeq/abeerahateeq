@@ -1,38 +1,119 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hey,%20I'm%20Abeerah!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Engineer%20%26%20Software%20Engineering%20Student&descAlignY=55&descSize=18" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A3D,45:2563EB,100:7C3AED&height=230&section=header&text=DOMAIN%20EXPANSION&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ABEERAH%20ATEEQ%20%7C%20AI%2FML%20ENGINEER%20%26%20SOFTWARE%20ENGINEERING%20STUDENT&descAlignY=57&descSize=15" width="100%" alt="Domain Expansion header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D46FA5&center=true&vCenter=true&width=640&lines=AI%2FML+engineer+%2B+SE+student+%F0%9F%8E%93;Backend+AI+Engineer+Intern+%40+FlyRank+AI+%F0%9F%A4%96;Co-built+%26+launched+MINTI%2C+Top+30+at+DoraHacks+%F0%9F%8F%86;Building+AI+you+can+actually+trust+%F0%9F%92%AB;Team+leader+at+3+hackathons+%F0%9F%9A%80;Always+one+more+bug+away+from+done+%F0%9F%90%9B" alt="Typing SVG" />
+<a href="https://tenor.com/view/gojo-satoru-gojo-hollow-purple-gif-5856908651248993507">
+<img src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" width="92" alt="Animated coding sticker"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=abeerahateeq&label=Profile%20Views&color=D46FA5&style=flat" alt="profile views" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=67D5FF&center=true&vCenter=true&width=720&lines=AI%2FML+Engineer+%7C+Software+Engineering+Student;Building+trustworthy+AI+systems;Agentic+AI+%7C+LLM+Pipelines+%7C+Evaluation;Turning+ideas+into+working+products;Don't+worry.+My+code+is+the+strongest." alt="Typing SVG"/>
+
+<p><em>"Don't worry. My code is the strongest."</em></p>
+
+<p>
+<a href="https://linkedin.com/in/abeerah-ateeq-141750318"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/abeerahateeq"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://portfolio-mauve-ten-dovyjyasgp.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6D5DFB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:abeerahateeq7017@gmail.com"><img src="https://img.shields.io/badge/Email-EA4AAA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=abeerahateeq&label=Profile%20Views&color=2563EB&style=flat" alt="profile views"/>
 
 </div>
 
-<br>
+---
 
-## 🌷 about me <img align="right" width="92" src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" />
+### 👁️ The Six Eyes — *About Me*
 
-```yaml
-name: Abeerah Ateeq
-role: AI/ML Engineer & Software Engineering Student
-based_in: Faisalabad, Pakistan 🇵🇰
-currently_working: Backend AI Engineer Intern @ FlyRank AI
-currently_studying: BS Software Engineering @ Virtual University of Pakistan
-currently_building: SDOS — an AI research discovery platform
-currently_learning: Agentic AI Engineering (PIAIC), Google Data Analytics
-interested_in: reliable, transparent & human-centered AI
-fun_fact: I once chased a "Quantum Biophysics" bug that turned out to be a rogue fallback value 🐛
-```
+Processing ideas, patterns, and data streams. I enjoy turning complex problems into useful, reliable software, especially where AI needs to be transparent and trustworthy.
 
-- 🔭 building AI systems where **trust matters**: tools that separate verifiable facts from AI judgment, and rules engines that decide while AI only explains
-- 🚀 co-built and launched **MINTI**, a free AI thinking companion, during the DoraDAO / DoraHacks 2.0 residency: **Top 30 and an $800 prize**
-- 🌱 currently deep in **Agentic AI**, LLM pipelines, and evaluation
-- 🏆 led teams at **Vibe Coding 2026** and **Girls in STEM Global Hackathon 2026**
-- 💌 reach me at **abeerahateeq7017@gmail.com**
-- ⚡ fun fact: I'd rather debug a classifier at midnight than leave it broken till morning
-
+- 🔵 **Lapse: Blue (Frontend & UI):** Building responsive interfaces with React, JavaScript, TypeScript, and Tailwind.
+- 🔴 **Reversal: Red (AI & Backend):** Working with Python, LLM pipelines, APIs, data workflows, and evaluation.
+- 🟣 **Hollow: Purple (Product Execution):** Bringing product ideas to life, from problem analysis and architecture to implementation and demos.
+- ⚡ **Currently Channeling:** SDOS, an AI-powered scientific discovery platform.
+- 💬 **Ask Me About:** Python, React, AI/ML, agentic systems, MINTI, or why Gojo is the strongest.
 
 <br>
+
+### ⚡ Cursed Techniques — *Tech Stack*
+
+<div align="center">
+
+**Primary Arsenal**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+**Frameworks & AI Tools**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Infrastructure & Data**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+---
+
+### 🌌 Special Grade Artifacts — *Featured Projects*
+
+| Technique / Project | Domain & Purpose | Cursed Energy (Stack) |
+| :--- | :--- | :--- |
+| **[SDOS](https://github.com/abeerahateeq/Scientific-Discovery-Operating-System-SDOS-)** | AI research discovery platform with paper ingestion, semantic search, knowledge graphs, and hypothesis generation. | `AI/ML` • `Python` • `LLMs` |
+| **[MINTI](https://github.com/abeerahateeq/MINTI)** | AI thinking companion that helps people clarify their ideas without writing their answers for them. | `Gemini` • `Groq` • `AI` |
+| **[Immigration Website Quality Auditor](https://github.com/abeerahateeq/immigration-website-quality-auditor)** | Audits authorized consultancy websites while separating verifiable facts from AI judgment. | `Python` • `AI` • `Streamlit` |
+| **[Transcript-to-Action Pipeline](https://github.com/abeerahateeq/transcript-to-action-pipeline)** | Turns meeting transcripts into summaries and structured action items. | `Python` • `LLMs` • `Streamlit` |
+| **[Lead Scoring Model](https://github.com/abeerahateeq/Lead-Scoring-Model)** | Scores leads using a reproducible machine-learning pipeline and synthetic data. | `Python` • `scikit-learn` |
+
+---
+
+### 🏆 Special Grade Records — *Experience & Recognitions*
+
+| Role / Recognition | Organization |
+| :--- | :--- |
+| Backend AI Engineer Intern | FlyRank AI |
+| AI & Data Science Intern | SafeXSolution |
+| Machine Learning Intern | NeuroFive Solutions |
+| Artificial Intelligence Intern | Decode Labs |
+| DoraHacks 2.0 — Top 30 & $800 prize | MINTI |
+| Team Leader — Top 30 Innovated Projects | Vibe Coding 2026 |
+| Lead AI Engineer & Co-Leader | Girls in STEM Global Hackathon 2026 |
+| USAII Global AI Hackathon — #84 of 424, Final Judging | Sahara Path |
+
+---
+
+### 📊 Cursed Energy Output — *GitHub Metrics*
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=abeerahateeq&show_icons=true&theme=tokyonight&hide_border=true&title_color=67D5FF&icon_color=8B5CF6&text_color=E5E7EB&bg_color=0B1220" alt="GitHub Stats"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abeerahateeq&layout=compact&theme=tokyonight&hide_border=true&title_color=67D5FF&text_color=E5E7EB&bg_color=0B1220" alt="Top Languages"/>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=abeerahateeq&theme=tokyonight&hide_border=true&background=0B1220&ring=67D5FF&fire=8B5CF6" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A3D,45:2563EB,100:7C3AED&height=120&section=footer" width="100%" alt="Blue and violet footer"/>
+
+<em>Throughout heaven and earth, the code is the strongest. ✦</em>
+
+</div>
 
 ## 💼 experience <img align="right" width="82" src="https://user-images.githubusercontent.com/74038190/216649421-9e9387cc-b2d3-4375-97e2-f4c43373d3ae.gif" />
 
