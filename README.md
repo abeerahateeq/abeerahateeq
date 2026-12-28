@@ -42,6 +42,10 @@
 <td><b>Also built</b></td>
 <td><a href="https://github.com/abeerahateeq/MINTI">MINTI</a> — an AI thinking companion focused on helping people clarify their own ideas</td>
 </tr>
+<tr>
+<td><b>Portfolio</b></td>
+<td><a href="https://portfolio-mauve-ten-dovyjyasgp.vercel.app/">Explore my portfolio and selected work →</a></td>
+</tr>
 </table>
 
 I enjoy taking ideas from problem analysis to working products, with a particular interest in making AI systems more transparent, useful, and reliable.
