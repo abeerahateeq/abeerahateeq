@@ -10,7 +10,7 @@
 
 <br>
 
-## 🌷 about me
+## 🌷 about me <img align="right" width="92" src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" />
 
 ```yaml
 name: Abeerah Ateeq
@@ -31,24 +31,10 @@ fun_fact: I once chased a "Quantum Biophysics" bug that turned out to be a rogue
 - 💌 reach me at **abeerahateeq7017@gmail.com**
 - ⚡ fun fact: I'd rather debug a classifier at midnight than leave it broken till morning
 
-<br>
-
-## 🧸 little coding companions
-
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" width="110" />
-<img src="https://user-images.githubusercontent.com/74038190/216649421-9e9387cc-b2d3-4375-97e2-f4c43373d3ae.gif" width="110" />
-<img src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" width="110" />
-<img src="https://user-images.githubusercontent.com/74038190/216649430-0a912dae-e61b-45cf-8f65-895bd6444f3a.gif" width="110" />
-
-<sub>Stickers from <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Cool GIFs for GitHub</a>.</sub>
-
-</div>
 
 <br>
 
-## 💼 experience
+## 💼 experience <img align="right" width="82" src="https://user-images.githubusercontent.com/74038190/216649421-9e9387cc-b2d3-4375-97e2-f4c43373d3ae.gif" />
 
 | Role | Where | When |
 |---|---|---|
@@ -60,7 +46,7 @@ fun_fact: I once chased a "Quantum Biophysics" bug that turned out to be a rogue
 
 <br>
 
-## 🧸 tech stack
+## 🧸 tech stack <img align="right" width="82" src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" />
 
 <div align="center">
 
@@ -88,7 +74,7 @@ fun_fact: I once chased a "Quantum Biophysics" bug that turned out to be a rogue
 
 <br>
 
-## 🎀 things I've built
+## 🎀 things I've built <img align="right" width="92" src="https://user-images.githubusercontent.com/74038190/216649430-0a912dae-e61b-45cf-8f65-895bd6444f3a.gif" />
 
 <details open>
 <summary><b>🕵️ Immigration Website Quality Auditor</b></summary>
@@ -146,6 +132,8 @@ An AI research platform that turns scattered papers into connected knowledge: in
 A free tool that helps you reflect and clarify your own ideas without letting AI write your answers. Co-built with a two-person team and launched publicly on Product Hunt.
 <br><br>
 🏆 DoraHacks 2.0: Top 30 and an $800 prize
+<br>
+<img src="https://user-images.githubusercontent.com/74038190/216649436-05c6a71a-0566-45aa-bc3f-f258ab12e491.gif" width="76" align="right" />
 </details>
 
 <br>
