@@ -15,7 +15,7 @@
 
 ---
 
-## Profile
+## Profile <img align="right" width="88" src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" alt="Animated coding sticker"/>
 
 <table>
 <tr>
@@ -52,7 +52,7 @@ I enjoy taking ideas from problem analysis to working products, with a particula
 
 ---
 
-## Current toolkit
+## Current toolkit <img align="right" width="82" src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" alt="Animated developer sticker"/>
 
 <div align="center">
 
@@ -84,7 +84,7 @@ I enjoy taking ideas from problem analysis to working products, with a particula
 
 ---
 
-## Selected work
+## Selected work <img align="right" width="90" src="https://user-images.githubusercontent.com/74038190/216649430-0a912dae-e61b-45cf-8f65-895bd6444f3a.gif" alt="Animated creative coding sticker"/>
 
 A selection of projects I've designed, built, tested, and shipped. Each illustrated preview links to the project; expand its details for the overview and demos.
 
@@ -211,7 +211,7 @@ A conversational guide to Pakistan's social safety-net programs.
 
 ---
 
-## Experience
+## Experience <img align="right" width="82" src="https://user-images.githubusercontent.com/74038190/216649421-9e9387cc-b2d3-4375-97e2-f4c43373d3ae.gif" alt="Animated working sticker"/>
 
 | Role | Organization | Period |
 | :--- | :--- | :--- |
@@ -257,6 +257,8 @@ A conversational guide to Pakistan's social safety-net programs.
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8D9E8,50:DCCBFF,100:BDEBFF&height=110&section=footer" width="100%" alt="Pastel footer"/>
+
+<img src="https://user-images.githubusercontent.com/74038190/216649436-05c6a71a-0566-45aa-bc3f-f258ab12e491.gif" width="72" alt="Small animated coding sticker"/>
 
 <em>Thanks for visiting. Keep building things that matter.</em>
 
